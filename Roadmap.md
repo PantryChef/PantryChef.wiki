@@ -8,20 +8,32 @@ _Please note that this roadmap is a living document and is subject to change at 
 * This will be our first pass at a bare-bones app that compiles and contains a landing page.
 * The app will have little to no functionality at this point.
 
-## Version 0.1: Basic Functionality _(Future)_
+## Version 0.1.0: Basic Functionality _(Future)_
 * Users should be able to manually add food items to their pantry.
 * Users should be able to manually add recipes to their recipe list.
 * Users should be able to see a list of items they've added in their pantry.
 * Users should be able to see a list of recipes in their recipe list.
+* UI clean up for landing page.
+
+## Version 0.1.1: Basic Functionality (continued) _(Future)_
+* Users should be able to delete an item from their pantry.
+* Users should be able to delete a recipe from their recipe list.
+* UI Cleanup for pantry and recipe list.
 
 ## Version 0.2: Scanning & Searching _(Future)_
 * Users should be able to scan barcodes of food items to add them to their pantry.
 * Users can retrieve a list of recipes (from those entered) that can be made using items in the pantry.
 
-## Version 0.3: Feedback from Alpha Testing _(Future)_
+## Version 0.3: Search Improvements _(Future)_
+* Users should be able to select a type of recipe they'd like to make (American, Chinese, Mexican, etc.)
+
+## Version 0.4: Revenue _(Future)_
+* Explore ads and subscription revenue streams.
+
+## Version 0.5: Feedback from Alpha Testing _(Future)_
 * _Nothing yet._
 
-## Version 0.4: Feedback from Beta Testing _(Future)_
+## Version 0.6: Feedback from Beta Testing _(Future)_
 * _Nothing yet._
 
 ## Version 1.0: First Release _(Future)_
@@ -32,3 +44,4 @@ _Please note that this roadmap is a living document and is subject to change at 
 
 ## Additional Features:
 * Incorporate a recipe database API to allow for a much greater search experience.
+* Using a recipe should reduce the amount of an ingredient left (and possibly delete it.)
