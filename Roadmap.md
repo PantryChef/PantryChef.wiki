@@ -51,3 +51,5 @@ _Please note that this roadmap is a living document and is subject to change at 
 ## Additional Features:
 * Incorporate a recipe database API to allow for a much greater search experience.
 * Using a recipe should reduce the amount of an ingredient left (and possibly delete it.)
+* Expired items could cause alerts to display on startup or upon viewing MyPantry warning the user that they should discard the item.
+* Expired items could self-delete from local storage via a cron job or some other trigger. Until then, the expired state could prevent the item from being used in a recipe.
